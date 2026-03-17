@@ -1,0 +1,10 @@
+{"city": "Jakarta", "price": 1758, "product": "Headphone", "quantity": 1, "timestamp": "2026-03-16 11:57:51", "transaction_id": 1}
+{"city": "Bali", "price": 1229, "product": "Laptop", "quantity": 3, "timestamp": "2026-03-16 11:58:18", "transaction_id": 10}
+{"city": "Bandung", "price": 1537, "product": "Headphone", "quantity": 2, "timestamp": "2026-03-16 11:57:54", "transaction_id": 2}
+{"city": "Medan", "price": 796, "product": "Mouse", "quantity": 4, "timestamp": "2026-03-16 11:57:57", "transaction_id": 3}
+{"city": "Jakarta", "price": 945, "product": "Monitor", "quantity": 2, "timestamp": "2026-03-16 11:58:00", "transaction_id": 4}
+{"city": "Medan", "price": 380, "product": "Mouse", "quantity": 5, "timestamp": "2026-03-16 11:58:03", "transaction_id": 5}
+{"city": "Surabaya", "price": 1969, "product": "Mouse", "quantity": 1, "timestamp": "2026-03-16 11:58:06", "transaction_id": 6}
+{"city": "Jakarta", "price": 224, "product": "Keyboard", "quantity": 5, "timestamp": "2026-03-16 11:58:09", "transaction_id": 7}
+{"city": "Surabaya", "price": 1445, "product": "Headphone", "quantity": 5, "timestamp": "2026-03-16 11:58:12", "transaction_id": 8}
+{"city": "Jakarta", "price": 512, "product": "Mouse", "quantity": 5, "timestamp": "2026-03-16 11:58:15", "transaction_id": 9}
